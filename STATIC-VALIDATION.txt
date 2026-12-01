@@ -1,0 +1,2 @@
+Parsed 40 Java files; syntax errors: 0. No dependency resolution or type checking.
+JSON parsed; all 15 configured mixin sources present; exact Minecraft dependency; no RenderPearl or SDL imports remain.
