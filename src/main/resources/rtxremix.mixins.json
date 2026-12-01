@@ -1,0 +1,25 @@
+{
+	"required": true,
+	"package": "rtxremix.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"GpuDeviceMixin",
+		"ItemFeatureRendererMixin",
+		"LevelRendererMixin",
+		"ModelFeatureRendererMixin",
+		"ParticleStorageInvoker",
+		"QuadParticleRenderStateMixin",
+		"RenderSectionMixin",
+		"RenderSectionRegionMixin",
+		"RenderSetupAccessor",
+		"RenderTypeAccessor",
+		"SectionCompilerMixin",
+		"SpriteContentsAccessor",
+		"TextureAtlasMixin",
+		"TextureAtlasSpriteAccessor",
+		"TextureBindingAccessor"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
